@@ -62,8 +62,8 @@ It can serve as a **decision-support tool** for doctors and researchers to detec
 
 | 📊 Metric | ✅ Score |
 |-----------|----------|
-| 🧠 **Training Accuracy** | ~95% |
-| 🧪 **Testing Accuracy** | ~78% |
+| 🧠 **Training Accuracy** | ~78% |
+| 🧪 **Testing Accuracy** | ~77% |
 | 🔍 **Performance** | Reliable predictions on new patient data |
 
 ---
